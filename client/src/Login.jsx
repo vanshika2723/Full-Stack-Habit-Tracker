@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { Target, Eye, EyeOff, ArrowRight } from "lucide-react";
 
-const API = "http://localhost:5000/api/auth";
+const API = `${import.meta.env.VITE_API_URL}/auth`;
 
 export default function Login() {
   const [email, setEmail] = useState("");

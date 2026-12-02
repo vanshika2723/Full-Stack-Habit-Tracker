@@ -10,7 +10,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-const API = "http://localhost:5000/api/auth";
+const API = `${import.meta.env.VITE_API_URL}/auth`;
 
 export default function Register() {
   const [name, setName] = useState("");

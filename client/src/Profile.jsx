@@ -9,7 +9,7 @@ import {
   Clock,
 } from "lucide-react";
 
-const API = "http://localhost:5000/api/auth";
+const API = `${import.meta.env.VITE_API_URL}/auth`;
 
 export default function Profile() {
   const [name, setName] = useState("");
